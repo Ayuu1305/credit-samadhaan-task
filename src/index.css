@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+/* Design tokens mirrored from ATSFlowAdmin so both products share one visual language. */
+@theme static {
+  --color-brand: #6d4aff;
+  --color-brand-hover: #5531f0;
+  --color-brand-active: #4f2fe0;
+  --color-brand-tint: #f0ecff;
+  --color-brand-soft: #e3dcff;
+  --color-brand-mid: #9b85ff;
+  --color-brand-text: #5b38f0;
+
+  --color-app: #f7f7f9;
+  --color-surface: #ffffff;
+  --color-hover: #f4f3f8;
+
+  --color-ink: #16151c;
+  --color-ink-nav: #3b3946;
+  --color-ink-muted: #6c6a78;
+  --color-ink-subtle: #706e7c;
+
+  --color-line: #ebeaf0;
+  --color-line-input: #e6e5ec;
+
+  --color-tone-red-bg: oklch(0.95 0.035 25);
+  --color-tone-red-fg: oklch(0.52 0.17 25);
+
+  --font-sans: "Geist", system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 9px;
+
+  --breakpoint-md: 720px;
+  --breakpoint-xl: 1180px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-app);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
